@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optimum Dental Clinic</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#d4af37;--bg:#050505;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:var(--bg);color:#fff;}
+header{text-align:center;padding:30px;}
+header img{width:120px;}
+header h1{color:var(--gold);} 
+nav{display:flex;justify-content:center;gap:25px;padding:15px;background:#000;position:sticky;top:0;}
+nav a{color:#fff;text-decoration:none;}
+.hero{height:90vh;background:url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1200') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;}
+.hero::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,0.7);} 
+.hero-content{position:relative;}
+.btn{padding:12px 25px;background:var(--gold);color:#000;border-radius:30px;text-decoration:none;display:inline-block;margin-top:10px;}
+section{padding:60px 20px;}
+.container{max-width:1100px;margin:auto;}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+.service{background:#111;padding:20px;border-radius:10px;text-align:center;border:1px solid #222;}
+.gallery{position:relative;overflow:hidden;border-radius:10px;}
+.gallery img{width:100%;display:none;}
+.gallery img.active{display:block;}
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.review{background:#111;padding:20px;border-radius:10px;border:1px solid #222;}
+form input, form textarea{width:100%;padding:10px;margin:10px 0;background:#111;border:1px solid #333;color:#fff;border-radius:5px;}
+footer{text-align:center;padding:20px;background:#000;}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;padding:15px;border-radius:50%;color:#fff;text-decoration:none;}
+</style>
+</head>
+<body>
+<header>
+<img src="logo.png">
+<h1>Optimum Dental Clinic</h1>
+<p>Your Smile, Our Commitment</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+<section class="hero">
+<div class="hero-content">
+<h2>Your Smile, Our Commitment</h2>
+<p>Advanced dental care for a healthy smile</p>
+<a href="tel:8910886561" class="btn">Book Appointment</a>
+</div>
+</section>
+<section id="about"><div class="container grid">
+<div>
+<h2 style="color:var(--gold)">About Doctor</h2>
+<div style="background:#111;padding:20px;border-radius:12px;border:1px solid #333;box-shadow:0 0 20px rgba(212,175,55,0.2);">
+<h3 style="color:var(--gold);margin-bottom:10px;">Dr. Apratim Chakrabarti</h3>
+<p style="margin-bottom:10px;">Dental Surgeon BDS (WBUHS), Kolkata</p>
+<p style="margin-bottom:10px;">Former House Surgeon -</p>
+<ul style="padding-left:18px;line-height:1.8;">
+<li>Dr. R Ahmed Dental College & Hospital, Kolkata</li>
+<li>IPGMER & SSKM (PG Hospital), Kolkata</li>
+</ul>
+<div style="margin-top:15px;display:flex;gap:10px;flex-wrap:wrap;">
+<span style="background:var(--gold);color:#000;padding:6px 12px;border-radius:20px;font-size:12px;">Dental Surgeon</span>
+<span style="background:var(--gold);color:#000;padding:6px 12px;border-radius:20px;font-size:12px;">Root Canal Expert</span>
+<span style="background:var(--gold);color:#000;padding:6px 12px;border-radius:20px;font-size:12px;">Cosmetic Dentistry</span>
+</div>
+</div>
+</div>
+<img src="doctor.jpg" style="width:100%;border-radius:12px;object-fit:cover;box-shadow:0 0 20px rgba(212,175,55,0.3);">
+</div></section>
+<section id="services"><div class="container">
+<h2 style="text-align:center;color:var(--gold)">Services</h2>
+<div class="services">
+<div class="service">Cleaning</div>
+<div class="service">Whitening</div>
+<div class="service">Root Canal</div>
+<div class="service">Implants</div>
+<div class="service">Braces</div>
+</div></div></section>
+<section id="gallery"><div class="container">
+<h2 style="text-align:center;color:var(--gold)">Clinic Gallery</h2>
+<div class="gallery" id="slider">
+<img src="clinic.jpg" class="active">
+<img src="clinic2.jpg">
+<img src="clinic3.jpg">
+</div>
+</div></section>
+<section><div class="container">
+<h2 style="text-align:center;color:var(--gold)">Google Reviews</h2>
+
+<!-- Elfsight Google Reviews -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-c9197b3b-6eba-442a-84bb-170fcecc1078" data-elfsight-app-lazy></div>
+
+<p style="text-align:center;margin-top:15px;">⭐ Real reviews from Google</p>
+</div></section>
+<section><div class="container">
+<h2 style="text-align:center;color:var(--gold)">Clinic Video</h2>
+<iframe width="100%" height="300" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe>
+</div></section>
+<section id="contact"><div class="container">
+<h2>Book Appointment</h2>
+<form id="appointmentForm">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+<input type="date" id="date" required>
+<textarea id="problem" placeholder="Your Problem"></textarea>
+<button type="submit" class="btn">Book Appointment</button>
+</form>
+<p id="successMsg" style="color:lightgreen;display:none;">✅ Appointment request sent on WhatsApp!</p>
+
+<script>
+document.getElementById('appointmentForm').addEventListener('submit', function(e){
+e.preventDefault();
+
+let name = document.getElementById('name').value;
+let phone = document.getElementById('phone').value;
+let date = document.getElementById('date').value;
+let problem = document.getElementById('problem').value;
+
+let message = `Appointment Request:%0AName: ${name}%0APhone: ${phone}%0ADate: ${date}%0AProblem: ${problem}`;
+
+let whatsappURL = `https://wa.me/918910886561?text=${message}`;
+
+window.open(whatsappURL, '_blank');
+
+document.getElementById('successMsg').style.display = 'block';
+});
+</script>
+<p>📍 Mahishadal, Haldia, Purba Medinipur</p>
+<a href="https://maps.app.goo.gl/ziSzkmpb29RzkeJD8" target="_blank" class="btn">📍 Open in Google Maps</a>
+<iframe src="https://maps.google.com/maps?q=Optimum%20Dental%20Clinic%20Mahishadal&t=&z=15&output=embed" width="100%" height="250"></iframe>
+</div></section>
+<a href="https://wa.me/918910886561" class="whatsapp">💬</a>
+<footer><p>© 2026 Optimum Dental Clinic</p></footer>
+<script>
+let i=0;const imgs=document.querySelectorAll('#slider img');
+setInterval(()=>{imgs[i].classList.remove('active');i=(i+1)%imgs.length;imgs[i].classList.add('active');},3000);
+</script>
+</body>
+</html>
